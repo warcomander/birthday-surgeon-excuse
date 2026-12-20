@@ -4,7 +4,9 @@
 One line, 131 characters: a 3 a.m. biro-on-the-hand reminder, washed off
 like a surgeon scrubbing in, and the patient (the birthday) is lost.
 Chosen by a candidate tournament gated pairwise by GLM against a strong
-winner-pattern benchmark excuse, in both label orders.
+winner-pattern benchmark excuse, in both label orders (margins 2 and 3).
+The runner-up was a reminder that said "buy card" but never "give card";
+the surgeon line won on the fresher final image: lost the patient.
 """
 
 import os
